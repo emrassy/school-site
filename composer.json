@@ -1,0 +1,11 @@
+{
+  "name": "school/site",
+  "description": "Simple school website (PHP + MySQL + Bootstrap + Axios + optional PHPMailer)",
+  "type": "project",
+  "require": {
+    "php": ">=8.0",
+    "ext-pdo": "*",
+    "phpmailer/phpmailer": "^6.10"
+  },
+  "minimum-stability": "stable"
+}
